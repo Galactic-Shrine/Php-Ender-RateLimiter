@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ar" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="ender.rate_limiter.too_many_requests" xml:space="preserve"><source>Too many requests. Please try again later.</source><target>طلبات كثيرة جدًا. يُرجى إعادة المحاولة لاحقًا.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limiter.too_many_requests">Zu viele Anfragen. Bitte versuchen Sie es später noch einmal.</text>
+</translations>

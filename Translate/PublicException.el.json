@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.key_invalid": "Το αναγνωριστικό ορίου επιτοκίου είναι άκυρο.",
+  "ender.rate_limit.settings_invalid": "Οι ρυθμίσεις ορίου ταχύτητας είναι άκυρες."
+}

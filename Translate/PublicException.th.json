@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.key_invalid": "ตัวระบุค่าลิมิตไม่ถูกต้อง",
+  "ender.rate_limit.settings_invalid": "ค่าจํากัดของอัตราไม่ถูกต้อง"
+}

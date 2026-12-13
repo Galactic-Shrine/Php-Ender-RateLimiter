@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limit.key_invalid">レートリミット識別子は無効です。</text>
+  <text key="ender.rate_limit.settings_invalid">レート制限の設定は無効です。</text>
+</translations>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limit.key_invalid">شرح حد شناخت کنندہ غیر منصفانہ ہے۔</text>
+  <text key="ender.rate_limit.settings_invalid">شرح حدیث صحیح نہیں ہے۔</text>
+</translations>

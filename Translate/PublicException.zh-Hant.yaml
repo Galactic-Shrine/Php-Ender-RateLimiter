@@ -1,0 +1,2 @@
+ender.rate_limit.key_invalid: "速率限制标识符不合法。"
+ender.rate_limit.settings_invalid: "速率限制設定不合法。"

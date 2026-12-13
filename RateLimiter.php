@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\RateLimiter;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use Closure;
 use GalacticShrine\Ender\RateLimiter\Storage\AttemptStorageInterface;
 use InvalidArgumentException;
@@ -17,14 +18,30 @@ final class RateLimiter
     public function Attempt(string $Key, int $Limit, int $WindowSeconds): RateLimitDecision
     {
         if ($Key === '' || strlen($Key) > 256 || $Limit < 1 || $WindowSeconds < 1 || $WindowSeconds > 31536000) {
-            throw new InvalidArgumentException('Invalid rate limiting parameters.');
+            $Exception = new InvalidArgumentException('Invalid rate limiting parameters.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.rate_limit.settings_invalid',
+                );
+            }
+            throw $Exception;
         }
         return $this->Storage->Consume($Key, $Limit, $WindowSeconds, $this->Now());
     }
 
     public function Reset(string $Key): void
     {
-        if ($Key === '' || strlen($Key) > 256) { throw new InvalidArgumentException('Invalid rate limiting key.'); }
+        if ($Key === '' || strlen($Key) > 256) {
+            $Exception = new InvalidArgumentException('Invalid rate limiting key.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.rate_limit.key_invalid',
+                );
+            }
+            throw $Exception;
+        }
         $this->Storage->Reset($Key);
     }
 
